@@ -48,7 +48,7 @@ gcloud builds submit --config=cloudbuild.yaml
 | `CORS_ORIGIN` | No | Allowed CORS origin |
 | `FIREBASE_PROJECT_ID` | Yes | Firebase project |
 | `FIREBASE_ADMIN_SERVICE_ACCOUNT_KEY` | Yes | Firebase service account |
-| `ALGOLIA_APP_ID` | Yes | Algolia app ID |
+| `ALGOLIA_APPLICATION_ID` | Yes | Algolia app ID |
 | `ALGOLIA_ADMIN_API_KEY` | Yes | Algolia admin key |
 | `ALGOLIA_SEARCH_API_KEY` | Yes | Algolia search key |
 | `ALGOLIA_INDEX_NAME` | Yes | Algolia index name |

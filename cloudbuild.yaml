@@ -36,7 +36,7 @@ steps:
       - '--cpu=1'
       - '--timeout=60s'
       - '--set-env-vars=NODE_ENV=production,PLATFORM_URL=https://agentbase.me'
-      - '--update-secrets=PLATFORM_SERVICE_TOKEN=goodneighbor-platform-service-token:latest,CORS_ORIGIN=goodneighbor-cors-origin:latest,FIREBASE_ADMIN_SERVICE_ACCOUNT_KEY=goodneighbor-firebase-admin-service-account-key:latest,FIREBASE_PROJECT_ID=goodneighbor-firebase-project-id:latest,ALGOLIA_APP_ID=goodneighbor-algolia-app-id:latest,ALGOLIA_ADMIN_API_KEY=goodneighbor-algolia-admin-api-key:latest,ALGOLIA_SEARCH_API_KEY=goodneighbor-algolia-search-api-key:latest,ALGOLIA_INDEX_NAME=goodneighbor-algolia-index-name:latest'
+      - '--update-secrets=PLATFORM_SERVICE_TOKEN=goodneighbor-platform-service-token:latest,CORS_ORIGIN=goodneighbor-cors-origin:latest,FIREBASE_ADMIN_SERVICE_ACCOUNT_KEY=goodneighbor-firebase-admin-service-account-key:latest,FIREBASE_PROJECT_ID=goodneighbor-firebase-project-id:latest,ALGOLIA_APPLICATION_ID=goodneighbor-algolia-application-id:latest,ALGOLIA_ADMIN_API_KEY=goodneighbor-algolia-admin-api-key:latest,ALGOLIA_SEARCH_API_KEY=goodneighbor-algolia-search-api-key:latest,ALGOLIA_INDEX_NAME=goodneighbor-algolia-index-name:latest'
 
 images:
   - 'gcr.io/$PROJECT_ID/goodneighbor-mcp-server:$COMMIT_SHA'
